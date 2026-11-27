@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Praktikum JavaScript</title>
+</head>
+<body>
+  <h2>Praktikum Basic JavaScript</h2>
+  <p>Lihat hasil melalui Console (F12).</p>
+
+  <script>
+    // TULIS KODE DI SINI
+    const nama = "Firas";
+let umur = 18;
+let nilai = 85;
+let aktif = true;
+const prodi = "Teknik Informatika";
+
+console.log("Nama:", nama);
+console.log("Umur:", umur);
+console.log("Nilai:", nilai);
+console.log("Status aktif:", aktif);
+console.log("Prodi:", prodi);
+console.log("Tipe nilai:", typeof nilai);
+  </script>
+
+  <script>
+    const tugas = 80;
+const uts = 75;
+let uas = 90;
+
+let akhir = tugas * 0.30 + uts * 0.30 + uas * 0.40;
+console.log("Nilai akhir (UAS 90):", akhir);
+console.log("Lulus:", akhir >= 60);
+
+// Modifikasi: ubah nilai UAS menjadi 50
+uas = 50;
+akhir = tugas * 0.30 + uts * 0.30 + uas * 0.40;
+console.log("Nilai akhir (UAS 50):", akhir);
+console.log("Lulus:", akhir >= 60);
+
+// Uji operator aritmetika dasar
+console.log("Tambah (+):", 10 + 3);
+console.log("Kurang (-):", 10 - 3);
+console.log("Kali (*):", 10 * 3);
+console.log("Bagi (/):", 10 / 3);
+console.log("Modulus (%):", 10 % 3);
+  </script>
+
+  <script>
+    function cekKategori(nilai) {
+  let kategori;
+  if (nilai >= 85) {
+    kategori = "A";
+  } else if (nilai >= 70) {
+    kategori = "B";
+  } else if (nilai >= 60) {
+    kategori = "C";
+  } else {
+    kategori = "D";
+  }
+  console.log("Nilai:", nilai, "| Kategori:", kategori);
+}
+
+cekKategori(78); // B
+cekKategori(92); // A
+cekKategori(65); // C
+cekKategori(45); // D
+  </script>
+
+  <script>
+    function hitungDiskon(harga, persen) {
+  return harga - (harga * persen / 100);
+}
+
+for (let i = 1; i <= 3; i++) {
+  const harga = i * 10000;
+  const bayar = hitungDiskon(harga, 10);
+  console.log("Barang", i, "Harga:", harga, "Bayar:", bayar);
+}
+  </script>
+
+  <script>
+    function prosesNilaiMahasiswa(namaMahasiswa, tugas, uts, uas) {
+  const nilaiAkhir = (tugas * 0.30) + (uts * 0.30) + (uas * 0.40);
+  const statusKelulusan = nilaiAkhir >= 60 ? "LULUS" : "TIDAK LULUS";
+
+  console.log("Nama Mahasiswa:", namaMahasiswa);
+  console.log("Nilai Akhir:", nilaiAkhir);
+  console.log("Status Kelulusan:", statusKelulusan);
+}
+
+// Contoh pengujian sesuai modul: Tugas 80, UTS 70, UAS 90 -> 81 -> LULUS
+prosesNilaiMahasiswa("Muhammad Firas Alfairobi", 80, 70, 90);
+  </script>
+</body>
+</html>
